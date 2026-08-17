@@ -1,0 +1,40 @@
+FAKE NEWS DETECTION — EVALUATION REPORT
+============================================================
+
+Model : Logistic Regression
+  Accuracy  : 1.0000
+  AUC-ROC   : 1.0000
+  Precision : 1.0000
+  Recall    : 1.0000
+  F1-Score  : 1.0000
+  CV-5 Acc  : 1.0000 ± 0.0000
+  Train time: 0.04s
+
+Model : Naive Bayes
+  Accuracy  : 1.0000
+  AUC-ROC   : 1.0000
+  Precision : 1.0000
+  Recall    : 1.0000
+  F1-Score  : 1.0000
+  CV-5 Acc  : 1.0000 ± 0.0000
+  Train time: 0.03s
+
+Model : Random Forest
+  Accuracy  : 1.0000
+  AUC-ROC   : 1.0000
+  Precision : 1.0000
+  Recall    : 1.0000
+  F1-Score  : 1.0000
+  CV-5 Acc  : 1.0000 ± 0.0000
+  Train time: 0.25s
+
+Model : Gradient Boosting
+  Accuracy  : 1.0000
+  AUC-ROC   : 1.0000
+  Precision : 1.0000
+  Recall    : 1.0000
+  F1-Score  : 1.0000
+  CV-5 Acc  : 1.0000 ± 0.0000
+  Train time: 0.96s
+
+Best model: Logistic Regression
